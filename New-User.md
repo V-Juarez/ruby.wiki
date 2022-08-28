@@ -20,3 +20,11 @@ Descomentar`bcrypt` de Gemfile
 ```rb
 gem "bcrypt", "~> 3.1.7"
 ```
+
+routes
+
+```ruby
+  namespace :authentication do
+    resources :users, only: [:new, :create]
+  end
+```
