@@ -10,7 +10,7 @@ Instalar
 rails tailwindcss:install
 ```
 
-Ejecutar para ver los cambios:
+Ejecutar para ver los cambios, inicia el compilador de Tailwind:
 
 ```sh
 bin/dev
